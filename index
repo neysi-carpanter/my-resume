@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме Клименко</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/styles.css">
+</head>
+<body>
+
+<main>
+    <section class="information_section">
+        <h1>Я розробниця сайтів</h1>
+        <p class="subtitle">Frontend-напрям, у майбутньому перейду на Unity</p>
+        <p>Мій псевдонім — Neysi Carpanter. Я створюю сторінки у вигляді відеоігор та портфоліо.</p>
+
+        <div class="buttons">
+            <a class="button button_primary" href="https://t.me/Neysi_011" target="_blank" rel="noopener">Telegram</a>
+            <a class="button button_secondary" href="mailto:ncarpanter5@gmail.com">Пошта</a>
+        </div>
+    </section>
+
+    <section class="avatar_section">
+        <img src="img/photo.jpg">
+    </section>
+</main>
+
+</body>
+</html>
